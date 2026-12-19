@@ -27,6 +27,6 @@ terraform {
 }
 
 provider "google" {
-  project     = "plucky-command-511816-g5"
-  region      = "us-central1"
+  project = "plucky-command-511816-g5"
+  region  = "us-central1"
 }
