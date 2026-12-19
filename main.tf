@@ -1,11 +1,11 @@
 resource "google_compute_instance" "demo-vm" {
   name         = "my-demo-vm"
-  machine_type = "e2-medium"
-  zone         = "asia-east1-a"
+  machine_type = "e2-micro"
+  zone         = "us-central1-c"
 
   boot_disk {
     initialize_params {
-      image = "debian-cloud/debian-11"
+      image = "debian-cloud/debian-13"
     }
   }
 
@@ -27,6 +27,6 @@ terraform {
 }
 
 provider "google" {
-  project     = "project-addaa4da-17e4-4d6e-ab0"
+  project     = "plucky-command-511816-g5"
   region      = "us-central1"
 }
